@@ -27,6 +27,13 @@ export function Shell({ children, mock, progress, minutesLeft, idle, onHome }:
                 {minutesLeft > 0 ? `GPU: ${minutesLeft} min left` : `GPU session ended (${idle ? 'inactivity' : 'time limit'})`}
               </span>
             )}
+            <div className="flex items-center gap-1">
+            <a href="https://jessecui.com/#attune" target="_blank" rel="noopener noreferrer" aria-label="About this project" title="About this project"
+              className="grid h-8 w-8 place-items-center rounded-md text-gray-500 hover:bg-gray-100 hover:text-gray-900">
+              <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                <circle cx="12" cy="12" r="10" /><path d="M12 16v-4M12 8h.01" />
+              </svg>
+            </a>
             <button onClick={toggle} aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'} title={dark ? 'Light mode' : 'Dark mode'}
               className="grid h-8 w-8 cursor-pointer place-items-center rounded-md text-gray-500 hover:bg-gray-100 hover:text-gray-900">
               <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -35,6 +42,7 @@ export function Shell({ children, mock, progress, minutesLeft, idle, onHome }:
                   : <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" />}
               </svg>
             </button>
+            </div>
           </div>
         </div>
         {progress && (
